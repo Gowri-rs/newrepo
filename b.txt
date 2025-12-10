@@ -1,1 +1,2 @@
-"this is branchB" 
+
+Combined changes from BranchA AND BranchB
